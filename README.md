@@ -12,6 +12,7 @@ Personal site for GitHub Pages: research, selected public projects, and experien
 - `assets/og.png`: 1200x630 link-preview image used by the Open Graph / Twitter tags
 - `assets/twin_follow_demo.mp4` + `twin_follow_poster.jpg`: EIRT cinematic follow demo
 - `assets/twin_demo.mp4` + `twin_demo_poster.jpg`: EIRT live twin interface demo
+- `assets/emergency_twin_demo.mp4` + `emergency_twin_poster.jpg`: Emergency Response Twin STEMI demo
 
 ## Updating
 

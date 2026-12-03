@@ -974,6 +974,10 @@ nav a.nav-cv:hover { background: rgba(212, 255, 79, 0.1); }
   background: #050807;
 }
 
+.fig-wide.fig-video video {
+  max-height: min(42rem, 70vh);
+}
+
 .fig-row .fig-video video {
   max-height: 18rem;
   object-fit: cover;
