@@ -961,6 +961,19 @@ nav a.nav-cv:hover { background: rgba(212, 255, 79, 0.1); }
   height: auto;
 }
 
+.fig-video .video-frame {
+  background: #050807;
+  line-height: 0;
+}
+
+.fig-video video {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 34rem;
+  background: #050807;
+}
+
 /* Paper figures have white backgrounds: keep them in a light mat. */
 .fig img.paper {
   background: #fff;
