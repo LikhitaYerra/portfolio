@@ -184,11 +184,11 @@
           <p>Interactive 3D digital twin: a CNN adapts sliding-mode gains while the robot navigates uncertainty.</p>
           <span class="spot-go">Watch the demo →</span>
         </a>
-        <a class="spot" href="#emergency-twin">
+        <a class="spot" href="https://emergency-response-twin.onrender.com" target="_blank" rel="noopener">
           <span class="spot-tag">Live demo</span>
           <h3>Emergency Response Twin</h3>
           <p>Cardiac digital twin from field ECG → hospital pre-allocation → 3D command center.</p>
-          <span class="spot-go">Watch the demo →</span>
+          <span class="spot-go">Open demo →</span>
         </a>
       </div>
     </section>
@@ -217,20 +217,18 @@
         </figcaption>
       </figure>
 
-      <figure id="emergency-twin" class="fig fig-wide fig-dark fig-video reveal">
-        <div class="video-frame">
-          <video controls playsinline preload="metadata" poster="assets/emergency_twin_poster.jpg"
-                 aria-label="Emergency Response Twin demo: Evolving STEMI from field ECG through hospital diversion to PCI">
-            <source src="assets/emergency_twin_demo.mp4" type="video/mp4" />
-          </video>
-        </div>
+      <figure class="fig fig-wide fig-dark reveal">
+        <button class="fig-open" type="button" data-full="assets/shot-emergency-twin.jpg" aria-label="Enlarge: Emergency Response Twin screenshot">
+          <img src="assets/shot-emergency-twin.jpg" width="1800" height="1125" loading="lazy"
+               alt="Screenshot of the Emergency Response Twin command center: a live ECG classified as STEMI at 98 percent, patient twin vitals, and a hospital operational twin that diverts from St. Mary's PCI Center to Riverside Heart Institute.">
+        </button>
         <figcaption>
           <span class="fig-tag">Live system · simulated scenario</span>
           <h3>Emergency Response Twin</h3>
           <p>
-            Evolving-STEMI run from collapse to PCI: Lead II streams into a 1-D CNN (STEMI 98%), the patient twin
-            forecasts deterioration, and the hospital twin diverts from a busy cath lab at St. Mary's to Riverside
-            Heart Institute, then pre-allocates the ICU bed and cardiologist.
+            Evolving-STEMI scenario. The ECG is classified as STEMI (98%), the patient twin forecasts deterioration,
+            and the hospital twin diverts from a PCI center whose cath lab is occupied to one with a free cath lab,
+            then pre-allocates the ICU bed and cardiologist.
           </p>
           <a class="pub-link" href="https://emergency-response-twin.onrender.com" target="_blank" rel="noopener">Open the demo</a>
           <a class="pub-link" href="https://github.com/LikhitaYerra/emergency-response-twin" target="_blank" rel="noopener">Code</a>
