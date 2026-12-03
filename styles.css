@@ -974,6 +974,11 @@ nav a.nav-cv:hover { background: rgba(212, 255, 79, 0.1); }
   background: #050807;
 }
 
+.fig-row .fig-video video {
+  max-height: 18rem;
+  object-fit: cover;
+}
+
 /* Paper figures have white backgrounds: keep them in a light mat. */
 .fig img.paper {
   background: #fff;

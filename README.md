@@ -10,12 +10,13 @@ Personal site for GitHub Pages: research, selected public projects, and experien
 - `styles.css`, `script.js`: styling, scroll reveal, active-section nav
 - `assets/Likhita_Yerra_CV.pdf`: CV linked from the hero, nav and contact section
 - `assets/og.png`: 1200x630 link-preview image used by the Open Graph / Twitter tags
-- `assets/twin_follow_demo.mp4` + `twin_follow_poster.jpg`: EIRT 2026 digital-twin demo clip
+- `assets/twin_follow_demo.mp4` + `twin_follow_poster.jpg`: EIRT cinematic follow demo
+- `assets/twin_demo.mp4` + `twin_demo_poster.jpg`: EIRT live twin interface demo
 
 ## Updating
 
 - Publication status chips (Submitted, Presenting, Presented, Accepted, Published) live in `.pub-venue` in `index.html`. Change the chip text when a status changes.
-- Keep the EIRT demo video web-compressed (about 1 MB). Replace `assets/twin_follow_demo.mp4` if you recapture the clip.
+- Keep the EIRT demo videos web-compressed (about 1 MB each). Replace the mp4 files if you recapture the clips.
 - When the CV changes, copy the new PDF over `assets/Likhita_Yerra_CV.pdf`.
 - The Emergency Response Twin demo runs on a free Render instance that sleeps when idle, so the first visit can take up to a minute.
 
